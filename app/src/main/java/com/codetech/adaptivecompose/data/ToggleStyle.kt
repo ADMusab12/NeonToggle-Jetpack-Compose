@@ -1,0 +1,16 @@
+package com.codetech.adaptivecompose.data
+
+enum class ToggleStyle {
+    CYAN_ORANGE_DARK,
+    WHITE_CYAN_PURPLE,
+    BLACK_ORANGE_LARGE,
+    BLACK_CYAN_LARGE,
+    DARK_METALLIC_PINK,
+    WHITE_ORANGE_TEAL,
+    TEXTURED_CYAN_PURPLE,
+    DARK_RED_ORANGE,
+    NAVY_SMALL_CYAN,
+    BLACK_ORANGE_MINIMAL,
+    AMBER_GLOW_DARK,
+    BLACK_AMBER_BOLD
+}
